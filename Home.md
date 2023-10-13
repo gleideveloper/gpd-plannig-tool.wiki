@@ -33,7 +33,7 @@
 Este padrão de nome ajuda a identificar o tipo de branch e a associá-lo diretamente a um termo específico do projeto, tornando o controle de versões e a colaboração mais organizados no GitHub. Certifique-se de adaptar o padrão de nome de acordo com as convenções de nomenclatura específicas do seu projeto e equipe, se aplicável.
 
 
-# Glosário é uma ótima prática para manter a clareza e a consistência na comunicação em projetos de desenvolvimento de software, especialmente ao usar o GitHub Projects. Aqui estão os padrões comuns para as quatro categorias que você mencionou:
+## Glosário é uma ótima prática para manter a clareza e a consistência na comunicação em projetos de desenvolvimento de software, especialmente ao usar o GitHub Projects. Aqui estão os padrões comuns para as quatro categorias que você mencionou:
 
 Claro, vou adicionar as informações sobre Épico, Release e Sprint aos termos já existentes:
 
