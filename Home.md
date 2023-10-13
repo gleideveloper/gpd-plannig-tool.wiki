@@ -37,7 +37,7 @@ Claro, vou adicionar as informações sobre Épico, Release e Sprint aos termos 
      - Dependências: Identificar qualquer dependência em outras tarefas ou recursos necessários para concluir a tarefa.
    - **Exemplo:** "Criar a página de registro de usuário", "Implementar a lógica de validação de formulário de registro."
 
-4. **Bug (Erro):**
+5. **Bug (Erro):**
    - **Definição:** Um problema ou comportamento indesejado que impede o sistema de funcionar corretamente.
    - **Características:**
      - Deve incluir informações detalhadas sobre o bug, como passos para reproduzir, comportamento esperado e comportamento real.
@@ -51,14 +51,14 @@ Claro, vou adicionar as informações sobre Épico, Release e Sprint aos termos 
      3. Erro é exibido.
 
 
-5. **Release (Entrega):**
+6. **Release (Entrega):**
    - **Definição:** Uma Release é uma versão do software que está pronta para ser implantada ou entregue aos usuários. Ela pode incluir várias User Stories, Features, tarefas e correções de Bugs.
    - **Características:**
      - Define um ponto de entrega ou implantação do software.
      - Pode ser numerada e datada para rastreabilidade.
    - **Exemplo:** "Release 2.0" incluiu as Features "Chat em Grupo" e "Chamadas de Vídeo" juntamente com correções de diversos Bugs.
 
-6. **Sprint:**
+7. **Sprint:**
    - **Definição:** Uma Sprint é um período de tempo definido em que a equipe de desenvolvimento trabalha em um conjunto específico de User Stories, Features, tarefas e Épicos. As Sprints são um componente do desenvolvimento ágil.
    - **Características:**
      - Normalmente têm uma duração fixa (por exemplo, 2 semanas).
