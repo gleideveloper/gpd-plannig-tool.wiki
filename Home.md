@@ -1,4 +1,39 @@
-Glosário é uma ótima prática para manter a clareza e a consistência na comunicação em projetos de desenvolvimento de software, especialmente ao usar o GitHub Projects. Aqui estão os padrões comuns para as quatro categorias que você mencionou:
+# Definir um padrão de nome para branches no GitHub
+
+É uma prática importante para manter o controle e a organização do desenvolvimento do seu projeto. Abaixo, você encontrará um padrão de nome para branches com base nos termos mencionados:
+
+1. **Épico**:
+   - Padrão de nome: `epico/nome-do-epico`
+   - Exemplo: `epico/melhorias-na-colaboracao`
+
+2. **User Story**:
+   - Padrão de nome: `user-story/nome-da-user-story`
+   - Exemplo: `user-story/login-com-conta-do-google`
+
+3. **Feature**:
+   - Padrão de nome: `feature/nome-da-feature`
+   - Exemplo: `feature/carrinho-de-compras`
+
+4. **Task**:
+   - Padrão de nome: `task/nome-da-task`
+   - Exemplo: `task/configurar-servidor-oauth`
+
+5. **Bug**:
+   - Padrão de nome: `bug/nome-do-bug`
+   - Exemplo: `bug/mensagens-offline`
+
+6. **Release**:
+   - Padrão de nome: `release/nome-da-release`
+   - Exemplo: `release/2.0`
+
+7. **Sprint**:
+   - Padrão de nome: `sprint/nome-da-sprint`
+   - Exemplo: `sprint/sprint-2`
+
+Este padrão de nome ajuda a identificar o tipo de branch e a associá-lo diretamente a um termo específico do projeto, tornando o controle de versões e a colaboração mais organizados no GitHub. Certifique-se de adaptar o padrão de nome de acordo com as convenções de nomenclatura específicas do seu projeto e equipe, se aplicável.
+
+
+# Glosário é uma ótima prática para manter a clareza e a consistência na comunicação em projetos de desenvolvimento de software, especialmente ao usar o GitHub Projects. Aqui estão os padrões comuns para as quatro categorias que você mencionou:
 
 Claro, vou adicionar as informações sobre Épico, Release e Sprint aos termos já existentes:
 
