@@ -2,31 +2,33 @@
 
 É uma prática importante para manter o controle e a organização do desenvolvimento do seu projeto. Abaixo, você encontrará um padrão de nome para branches com base nos termos mencionados:
 
-1. **Épico**:
+## **Épico**:
    - Padrão de nome: `epico/nome-do-epico`
    - Exemplo: `epico/melhorias-na-colaboracao`
 
-1.1. **User Story**:
-   - Padrão de nome: `user-story/nome-da-user-story`
-   - Exemplo: `user-story/login-com-conta-do-google`
+## **User Story**:
+- Padrão de nome: `user-story/nome-da-user-story`
+- Exemplo: `user-story/login-com-conta-do-google`
 
-1.1.1. **Feature**:
-   - Padrão de nome: `feature/nome-da-feature`
-   - Exemplo: `feature/carrinho-de-compras`
+### **Feature**:
+- Padrão de nome: `feature/nome-da-feature`
+- Exemplo: `feature/carrinho-de-compras`
 
-1.1.1.1. **Task**:
-   - Padrão de nome: `task/nome-da-task`
-   - Exemplo: `task/configurar-servidor-oauth`
+### **Task**:
+- Padrão de nome backend: `task/FE-nome-da-task`
+- Padrão de nome frontend: `task/BE-nome-da-task`
+- Exemplo: `task/FE-configurar-servidor-oauth`
 
-1.1.1.2. **Bug**:
-   - Padrão de nome: `bug/nome-do-bug`
-   - Exemplo: `bug/mensagens-offline`
+### **Bug**:
+- Padrão de nome backend: `bug/BE-nome-do-bug`
+- Padrão de nome frontend: `bug/FE-nome-do-bug`
+- Exemplo: `bug/BE-mensagens-offline`
 
-6. **Release**:
+## **Release**:
    - Padrão de nome: `release/nome-da-release`
    - Exemplo: `release/2.0`
 
-7. **Sprint**:
+## **Sprint**:
    - Padrão de nome: `sprint/nome-da-sprint`
    - Exemplo: `sprint/sprint-2`
 
