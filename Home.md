@@ -15,8 +15,8 @@
 - Exemplo: `feature/carrinho-de-compras`
 
 ### **Task**:
-- Padrão de nome backend: `task/FE-nome-da-task`
-- Padrão de nome frontend: `task/BE-nome-da-task`
+- Padrão de nome backend: `task/BE-nome-da-task`
+- Padrão de nome frontend: `task/FE-nome-da-task`
 - Exemplo: `task/FE-configurar-servidor-oauth`
 
 ### **Bug**:
