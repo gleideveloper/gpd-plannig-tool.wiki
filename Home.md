@@ -24,6 +24,11 @@
 - Padrão de nome frontend: `bug/FE-nome-do-bug`
 - Exemplo: `bug/BE-mensagens-offline`
 
+### **Pull Request**:
+- Padrão de nome backend: `pr/BE-nome-do-bug`
+- Padrão de nome frontend: `pr/FE-nome-do-bug`
+- Exemplo: `pr/BE-mensagens-offline`
+
 ## **Release**:
    - Padrão de nome: `release/nome-da-release`
    - Exemplo: `release/2.0`
