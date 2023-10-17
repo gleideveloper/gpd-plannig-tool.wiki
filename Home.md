@@ -6,19 +6,19 @@
    - Padrão de nome: `epico/nome-do-epico`
    - Exemplo: `epico/melhorias-na-colaboracao`
 
-2. **User Story**:
+1.1. **User Story**:
    - Padrão de nome: `user-story/nome-da-user-story`
    - Exemplo: `user-story/login-com-conta-do-google`
 
-3. **Feature**:
+1.1.1. **Feature**:
    - Padrão de nome: `feature/nome-da-feature`
    - Exemplo: `feature/carrinho-de-compras`
 
-4. **Task**:
+1.1.1.1. **Task**:
    - Padrão de nome: `task/nome-da-task`
    - Exemplo: `task/configurar-servidor-oauth`
 
-5. **Bug**:
+1.1.1.2. **Bug**:
    - Padrão de nome: `bug/nome-do-bug`
    - Exemplo: `bug/mensagens-offline`
 
